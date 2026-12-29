@@ -127,7 +127,7 @@ def hero(t, data, today):
             out.append(f'<text class="in" style="animation-delay:{.45 + i * .09:.2f}s" x="{x}" y="{top + (i + 2) * step + 3}"><tspan class="k">{row[0]}</tspan>: {escape(row[1])}</text>')
     for i, colour in enumerate(("red", "amber", "green", "cyan", "blue", "purple")):
         out.append(f'<rect class="in" style="animation-delay:{1.7 + i * .05:.2f}s" x="{x + i * 28}" y="{top + 16 * step - 4}" width="28" height="14" fill="{t[colour]}"/>')
-    y, code = top + 20 * step + 8, "if (brain == active) { build(); }"
+    y, code = top + 20 * step + 8, "./build.sh && ./measure.sh && git push"
     width = len(code) * 7.83
     out.append(f'<text x="24" y="{y}"><tspan class="g">harsh@iitkgp</tspan> <tspan class="c">~</tspan> <tspan class="p">$</tspan></text>')
     out.append(f'<text class="type" x="157" y="{y}" textLength="{width:.0f}">{escape(code)}</text>')
