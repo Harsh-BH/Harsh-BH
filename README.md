@@ -1,44 +1,39 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/hero-dark.svg">
-  <img width="100%" alt="A terminal running neofetch for Harsh Bhatt: Arch Linux, IIT Kharagpur class of 2027. The same details are in the text below." src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/hero-light.svg">
-</picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/hero-dark.svg"><img width="100%" alt="Harsh Bhatt, IIT Kharagpur class of 2027. Now founding software engineer at Corra Club, next associate software engineer at Capital One, previously AI engineer intern at AWL in Sapporo. Go, C++, Python and TypeScript." src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/hero-light.svg"></picture>
+</p>
 
-I'm Harsh. I build backend and ML systems, and I measure them before I trust them.
+<p align="center">
+<a href="https://portfolio-rust-ten-23.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/link-portfolio-dark.svg"><img alt="Portfolio" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/link-portfolio-light.svg"></picture></a>
+<a href="https://www.linkedin.com/in/harsh-bhatt-114a2a293/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/link-linkedin-dark.svg"><img alt="LinkedIn" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/link-linkedin-light.svg"></picture></a>
+<a href="https://www.kaggle.com/iharshbhatt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/link-kaggle-dark.svg"><img alt="Kaggle" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/link-kaggle-light.svg"></picture></a>
+<a href="https://medium.com/@harsh.aby.007"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/link-medium-dark.svg"><img alt="Medium" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/link-medium-light.svg"></picture></a>
+<a href="mailto:harsh.aby.007@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/link-email-dark.svg"><img alt="Email" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/link-email-light.svg"></picture></a>
+</p>
 
-- **Now:** founding software engineer at Corra Club, a loyalty platform with 34K members. I own the Shopify integration and the gift-card storefront, and work across the NestJS backend and AWS.
-- **Next:** joining Capital One as an associate software engineer.
-- **Before:** AI engineer intern at AWL in Sapporo, Japan.
-- **Studying:** B.Tech at IIT Kharagpur, class of 2027, with a minor in AI.
+### ~/projects
 
-[Portfolio](https://portfolio-rust-ten-23.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harsh-bhatt-114a2a293/) · [Kaggle](https://www.kaggle.com/iharshbhatt) · [Medium](https://medium.com/@harsh.aby.007) · [Email](mailto:harsh.aby.007@gmail.com)
+<p align="center">
+<a href="https://github.com/Harsh-BH/Sentinel"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/sentinel-dark.svg"><img width="410" alt="Sentinel, in Go: runs untrusted code, with one sandbox per program" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/sentinel-light.svg"></picture></a>
+<a href="https://github.com/Harsh-BH/garbage-collector"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/garbage-collector-dark.svg"><img width="410" alt="garbage-collector, in C++20: five garbage collectors behind one heap" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/garbage-collector-light.svg"></picture></a>
+<a href="https://github.com/Harsh-BH/headroom"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/headroom-dark.svg"><img width="410" alt="headroom, in PyTorch: at 512 sequences on a 6 GB GPU, MHA runs out of memory, GQA needs 4,103 MiB, MQA 3,335 and SWA 3,145" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/headroom-light.svg"></picture></a>
+<a href="https://github.com/Harsh-BH/crucible"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/crucible-dark.svg"><img width="410" alt="crucible, in Python: trains models to write infrastructure code by building and testing what they write" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/crucible-light.svg"></picture></a>
+<a href="https://github.com/Harsh-BH/Memora"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/memora-dark.svg"><img width="410" alt="Memora, in Go: long-term memory for LLM agents that lets go of stale facts" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/memora-light.svg"></picture></a>
+<a href="https://github.com/Harsh-BH/claude-voice"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/claude-voice-dark.svg"><img width="410" alt="claude-voice, in Python: talk to Claude Code on Linux and cut in at any time" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/claude-voice-light.svg"></picture></a>
+<a href="https://github.com/Harsh-BH/cirun"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/cirun-dark.svg"><img width="410" alt="cirun, in C++23: a local CI runner with parallel jobs" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/cirun-light.svg"></picture></a>
+<a href="https://github.com/Harsh-BH/aula-f75-linux"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/aula-f75-linux-dark.svg"><img width="410" alt="aula-f75-linux, in Python: controls the AULA F75 Max keyboard's lights and screen from Linux" src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/aula-f75-linux-light.svg"></picture></a>
+</p>
 
-## Things I've built
+### ~/contributions
 
-| Project | What it is |
-| --- | --- |
-| **[Sentinel](https://github.com/Harsh-BH/Sentinel)**<br>Go | Runs untrusted Python and C++ in nsjail sandboxes, queued through RabbitMQ.<br>A small Python program takes a median of 25.7 ms, sandbox setup included. |
-| **[garbage-collector](https://github.com/Harsh-BH/garbage-collector)**<br>C++20 | A GC runtime with five collector policies behind one heap.<br>Generational, incremental and concurrent collectors, with the concurrent one clean under ThreadSanitizer. |
-| **[headroom](https://github.com/Harsh-BH/headroom)**<br>PyTorch | Trains four attention variants from scratch, then serves each one until a 6 GB GPU runs out of memory.<br>Sliding-window attention held 512 sequences in 3,145 MiB, against 4,103 for GQA. |
-| **[crucible](https://github.com/Harsh-BH/crucible)**<br>Python | An RL environment for training models to write infrastructure code.<br>Rewards come from building and smoke-testing the output, and it studies how a model games the grader. |
-| **[Memora](https://github.com/Harsh-BH/Memora)**<br>Go | A long-term memory service for LLM agents.<br>I pre-registered a hypothesis about forgetting, and my own experiment falsified it on all five clauses. |
-| **[claude-voice](https://github.com/Harsh-BH/claude-voice)**<br>Python | Talk to Claude Code on Linux like a phone call.<br>You can interrupt it mid-sentence, and it goes quiet within about 0.4 s. |
-| **[cirun](https://github.com/Harsh-BH/cirun)**<br>C++23 | A local CI runner for YAML pipelines.<br>Runs each stage's jobs in parallel, and can block a `git push` that would fail. |
-| **[aula-f75-linux](https://github.com/Harsh-BH/aula-f75-linux)**<br>Python | Controls my keyboard's lighting and its tiny screen from Linux.<br>The protocol was recovered from the vendor's Windows driver and checked against USB captures. |
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/heap-dark.svg"><img width="100%" alt="My contribution graph drawn as a garbage-collected heap: active days are marked, empty days are swept away, and the survivors are compacted to the left." src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/heap-light.svg"></picture>
+</p>
 
-## My contribution graph, garbage-collected
+### ~/trophies
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/heap-dark.svg">
-  <img width="100%" alt="My contribution graph drawn as a heap: days with contributions are marked, empty days are swept away, and the survivors are compacted to the left." src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/heap-light.svg">
-</picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/awards-1-dark.svg"><img width="410" alt="Gold at Inter IIT Tech Meet 13.0. Finalist at Amex Campus Challenge 2026." src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/awards-1-light.svg"></picture>
+<a href="https://codeforces.com/profile/harsh21112005"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/awards-2-dark.svg"><img width="410" alt="Top 3,000 of 134,421 applicants for Amazon ML Summer School 2026. Codeforces Expert, peak rating 1606." src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/awards-2-light.svg"></picture></a>
+</p>
 
-Days with contributions are live objects and empty days are garbage. It marks, sweeps and compacts, like one of the collectors in [garbage-collector](https://github.com/Harsh-BH/garbage-collector).
-
-## Competitions
-
-- **Gold**, Inter IIT Tech Meet 13.0, on the Dream11 team problem
-- **Finalist**, Amex Campus Challenge 2026
-- **Amazon ML Summer School 2026**, one of 3,000 selected from 134,421 applicants
-- **Codeforces Expert**, peak rating 1606 ([harsh21112005](https://codeforces.com/profile/harsh21112005))
-
-<sub>Both graphics are drawn daily by [render.py](render.py), using only the Python standard library.</sub>
+<p align="center"><sub>drawn daily by <a href="render.py">render.py</a></sub></p>

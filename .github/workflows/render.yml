@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [render.py, .github/workflows/render.yml]
+    paths: [render.py, README.md, .github/workflows/render.yml]
 permissions:
   contents: write
 concurrency: render
