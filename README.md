@@ -1,79 +1,44 @@
-```zsh
-> neofetch
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/hero-dark.svg">
+  <img width="100%" alt="A terminal running neofetch for Harsh Bhatt: Arch Linux, IIT Kharagpur class of 2027. The same details are in the text below." src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/hero-light.svg">
+</picture>
 
-<img align="left" src="https://i.pinimg.com/1200x/37/0f/e9/370fe9f34f9a03835b33bda4cc78dc07.jpg" width="320"/>
+I'm Harsh. I build backend and ML systems, and I measure them before I trust them.
 
-```csharp
-Harsh-BH@github
--------------------------
-OS: Arch Linux x86_64
-Host: IIT Kharagpur
-Kernel: 6.x
-Uptime: 3+ years of building
-Shell: zsh 5.9
-Editor: Neovim / VS Code
-WM: bspwm / Hyprland
+- **Now:** founding software engineer at Corra Club, a loyalty platform with 34K members. I own the Shopify integration and the gift-card storefront, and work across the NestJS backend and AWS.
+- **Next:** joining Capital One as an associate software engineer.
+- **Before:** AI engineer intern at AWL in Sapporo, Japan.
+- **Studying:** B.Tech at IIT Kharagpur, class of 2027, with a minor in AI.
 
-Role: Software Developer | AI Researcher
-Domain: Web3 • AI Systems • Distributed Infra
+[Portfolio](https://portfolio-rust-ten-23.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harsh-bhatt-114a2a293/) · [Kaggle](https://www.kaggle.com/iharshbhatt) · [Medium](https://medium.com/@harsh.aby.007) · [Email](mailto:harsh.aby.007@gmail.com)
 
-Languages:
-  Python • C++ • C • JavaScript
-  TypeScript • Solidity • Bash
+## Things I've built
 
-ML Stack:
-  PyTorch • TensorFlow
-  Scikit-Learn • Pandas
-  LLM Fine-tuning • RAG Systems
+| Project | What it does | Worth a look for |
+| --- | --- | --- |
+| **[Sentinel](https://github.com/Harsh-BH/Sentinel)**<br>Go | Runs untrusted Python and C++ in nsjail sandboxes, queued through RabbitMQ | A small Python program takes a median of 25.7 ms, sandbox setup included |
+| **[garbage-collector](https://github.com/Harsh-BH/garbage-collector)**<br>C++20 | A GC runtime with five collector policies behind one heap | Generational, incremental and concurrent collectors, with the concurrent one clean under ThreadSanitizer |
+| **[headroom](https://github.com/Harsh-BH/headroom)**<br>PyTorch | Trains four attention variants from scratch, then serves each one until a 6 GB GPU runs out of memory | Sliding-window attention held 512 sequences in 3,145 MiB, against 4,103 for GQA |
+| **[crucible](https://github.com/Harsh-BH/crucible)**<br>Python | An RL environment for training models to write infrastructure code | Rewards come from building and smoke-testing the output, and it studies how a model games the grader |
+| **[Memora](https://github.com/Harsh-BH/Memora)**<br>Go | A long-term memory service for LLM agents | I pre-registered a hypothesis about forgetting, and my own experiment falsified it on all five clauses |
+| **[claude-voice](https://github.com/Harsh-BH/claude-voice)**<br>Python | Talk to Claude Code on Linux like a phone call | You can interrupt it mid-sentence, and it goes quiet within about 0.4 s |
+| **[cirun](https://github.com/Harsh-BH/cirun)**<br>C++23 | A local CI runner for YAML pipelines | Runs each stage's jobs in parallel, and can block a `git push` that would fail |
+| **[aula-f75-linux](https://github.com/Harsh-BH/aula-f75-linux)**<br>Python | Controls my keyboard's lighting and its tiny screen from Linux | The protocol was recovered from the vendor's Windows driver and checked against USB captures |
 
-Databases:
-  PostgreSQL • MongoDB
-  Redis • Vector DBs (Qdrant)
+## My contribution graph, garbage-collected
 
-Cloud & DevOps:
-  Docker • Kubernetes • AWS
-  CI/CD • Nginx • Linux Internals
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/heap-dark.svg">
+  <img width="100%" alt="My contribution graph drawn as a heap: days with contributions are marked, empty days are swept away, and the survivors are compacted to the left." src="https://raw.githubusercontent.com/Harsh-BH/Harsh-BH/output/heap-light.svg">
+</picture>
 
-```
+Days with contributions are live objects and empty days are garbage. It marks, sweeps and compacts, like one of the collectors in [garbage-collector](https://github.com/Harsh-BH/garbage-collector).
 
-<br clear="both"/>
+## Competitions
 
+- **Gold**, Inter IIT Tech Meet 13.0, on the Dream11 team problem
+- **Finalist**, Amex Campus Challenge 2026
+- **Amazon ML Summer School 2026**, one of 3,000 selected from 134,421 applicants
+- **Codeforces Expert**, peak rating 1606 ([harsh21112005](https://codeforces.com/profile/harsh21112005))
 
-
-
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Harsh-BH&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Harsh-BH&theme=tokyo-night&hide_border=true"/>
-</p>
-
-
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Harsh-BH&theme=tokyonight"/>
-</p>
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Harsh-BH&theme=tokyonight"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Harsh-BH&theme=tokyonight"/>
-</p>
-
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Harsh-BH&theme=tokyonight"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Harsh-BH&theme=tokyonight&utcOffset=5.5"/>
-</p>
-
-<p align="center">
-<a href="https://www.linkedin.com/in/harsh-bhatt-114a2a293/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:harsh.aby.007@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://www.kaggle.com/iharshbhatt">
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</a>
-</p>
+<sub>Both graphics are drawn daily by [render.py](render.py), using only the Python standard library.</sub>
